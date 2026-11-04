@@ -56,7 +56,7 @@
             // false claim about what builds.
             //
             // Raised to 0.39.0 with the fleet republish.
-            "version": "0.39.0"
+            "version": "0.51.0"
         },
 
         // Pure in-memory graph algorithms — no filesystem or network use.

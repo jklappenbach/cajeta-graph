@@ -50,7 +50,7 @@ env:
   # gated on. It is not a floor of its own: measured, the suite is 49
   # passed, 0 failed, 1 skipped on v0.28.0 and v0.29.0 alike.
   # Raised to v0.39.0 with the fleet republish.
-  CAJETA_VERSION: v0.39.0
+  CAJETA_VERSION: v0.51.0
 
 jobs:
   build-test:
