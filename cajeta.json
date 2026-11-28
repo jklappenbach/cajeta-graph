@@ -23,7 +23,7 @@
 
     "details": {
         "name":               "dev.cajeta.graph",
-        "version":            "0.1.5",
+        "version":            "0.1.6",
         "description":        "cajeta-graph — network analysis: graphs with typed edges, traversal and shortest paths, centrality incl. PageRank, and Louvain community detection",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -78,7 +78,7 @@
         // so this raise is forced by the dependency rather than by the
         // toolchain pin above. 0.3.6 is the unit release built for v0.39.0.
         "dev-dependencies": {
-            "dev.cajeta.unit": "0.3.6"
+            "dev.cajeta.unit": "0.3.7"
         },
 
         "repositories": [
